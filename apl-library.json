@@ -1,20 +1,20 @@
 {
-  "name": "isotope_rag",
-  "package": "isotope-rag",
-  "version": "1.0.0",
-  "title": "مكتبة isotope_rag — مكتبة isotope للغة APL للغة APL",
-  "description": "مكتبة isotope للغة APL. كلمات عربية للغة APL تلف حزمة isotope.",
-  "entry": "isotope_rag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "isotope-rag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "isotope_rag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-isotope_rag"
+ "name": "isotope_rag",
+ "package": "isotope-rag",
+ "version": "1.0.0",
+ "title": "مكتبة isotope_rag للغة APL",
+ "description": "مكتبة isotope للغة APL. كلمات عربية للغة APL تلف حزمة isotope.",
+ "entry": "isotope_rag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "isotope-rag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "isotope_rag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-isotope_rag"
 }
